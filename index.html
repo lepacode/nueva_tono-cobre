@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/styles.css?v55">
+    <link rel="stylesheet" href="estilos/mediaQueries.css?v55">
+    <link rel="stylesheet" href="estilos/normalize.css?v55">
+
+    <script src="cache.js"></script>
+    <script src="main.js"></script>
+    <title>Mis 15 años</title>
+</head>
+
+<body>
+
+
+
+    <div class="globos">
+        <img class="globos__img" src="assets/imagenes/GLOBOS1.webp" alt="">
+    </div>
+
+
+
+    <div class="vectortop">
+        <img class="vectortop__img" src="assets/imagenes/name.webp" alt="">
+    </div>
+
+    <div class="music">
+        <div class="music__icons">
+            <img class="music__icon" id="rebobinar" src="assets/vectores/rebobinar.svg" alt="">
+            <img class="music__icon" id="play" src="assets/vectores/playICON.svg" alt="">
+            <img class="music__icon" id="pause" src="assets/vectores/pauseICON.svg" alt="">
+            <img class="music__icon" id="adelantar" src="assets/vectores/ADELANTAR.svg" alt="">
+            <audio id="audio-musica" src="assets/musica.mp3"></audio>
+        </div>
+    </div>
+
+
+    <section class="temporizador contenedor block glow"  id="temporizador" data-aos="fade-up">
+        <h3 class="title title--tempo">Falta muy poquito</h3>
+        <div class="timer">
+            <div class="timer-item">
+                <p class="timer-value" id="days">0</p>
+                <p class="timer-label">Días</p>
+            </div>
+            <div class="timer-item">
+                <p class="timer-value" id="hours">0</p>
+                <p class="timer-label">Horas</p>
+            </div>
+            <div class="timer-item">
+                <p class="timer-value" id="minutes">0</p>
+                <p class="timer-label">Minutos</p>
+            </div>
+            <div class="timer-item">
+                <p class="timer-value" id="seconds">0</p>
+                <p class="timer-label">Segundos</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <div class="frase">
+        <h4 class="frase__paragraph">Acompañame a celebrar este <br>momento tan especial</h4>
+    </div>
+
+    <div class="contenedor fecha">
+
+        <img class="globo" src="assets/vectores/globo.svg" alt="">
+
+
+        <img class="icon" src="assets/vectores/dondeICON.svg" alt="">
+
+        <p class="donde__paragraph">Te espero el día 04 de Julio del 2026 <br>de 21:00 a 4:00am</p>
+
+    </div>
+
+    <div class="contenedor ubicacion">
+
+        <img class="globo2" src="assets/vectores/globo.svg" alt="">
+
+
+        <img class="icon" src="assets/vectores/gpsICON.svg" alt="">
+
+        <p class="donde__paragraph">Salón "Azul Eventos", Av. 1 N° 1622, La Plata, Provincia de Buenos Aires</p>
+
+        <img class="donde__img" src="assets/imagenes/salon.webp" alt="">
+
+        <a class="button__cta" href="https://maps.app.goo.gl/QAKTqqYs6CZkvEBg9">Ver ubicación</a>
+
+    </div>
+
+    <div class="contenedor dresscode">
+
+        <img class="globo3" src="assets/vectores/globo.svg" alt="">
+
+
+        <img class="icon" src="assets/vectores/perchaICON.svg" alt="">
+
+        <h4 class="contenedor__title">Dresscode: Elegante</h4>
+
+        <p class="contenedor__paragraph">(No asistir con los colores rosé y champagne)</p>
+
+    </div>
+
+    <div class="contenedor regalos">
+
+        <img class="globo4" src="assets/vectores/globo.svg" alt="">
+
+
+        <img class="icon" src="assets/vectores/regalosICON.svg" alt="">
+
+        <h4 class="contenedor__title">Regalos</h4>
+
+        <p class="contenedor__paragraph">Si tu intención es hacerme un regalo, en el salón habrá una urna para dejar tu
+            sobrecito, o tambien puedes hacer tu transferencia a mi cuenta</p>
+
+        <button class="button__cta button__cta-banco" id="toggle__button">Ver datos bancarios</button>
+
+        <div class="alias alias--hidden">
+            <h5 class="alias__title">Alias:</h5>
+            <h5 class="alias">luno.noe</h5>
+            <button class="alias__copiar"><svg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none'
+                    viewBox='0 0 24 24' style='vertical-align:middle;margin-right:4px;'>
+                    <rect x='7' y='7' width='10' height='14' rx='2' fill='currentColor' opacity='0.3' />
+                    <rect x='3' y='3' width='10' height='14' rx='2' stroke='currentColor' stroke-width='2'
+                        fill='none' />
+                </svg>Copiar Alias</button>
+            <div id="copiado-overlay" class="copiado-overlay">
+                <div id="copiado-lightbox" class="copiado-lightbox">¡Copiado!</div>
+            </div>
+        </div>
+
+    </div>
+
+    <section class="confirmacion contenedor block glow" id="correo" data-aos="fade-up">
+        <img class="globo5" src="assets/vectores/globo.svg" alt="">
+
+        <div class="confirmacion__container">
+            <h4 class="parrafo parrafo--confirmacion" data-aos="fade-right">
+                Recordá que tenes hasta el día 20 de Mayo del 2026 para confirmar tu
+                presencia 
+            </h4>
+            <div id="asistencia">
+                <div class="asistencia__radios">
+                    <label class="asistencia__radio">
+                        <input type="radio" name="attendanceOption" value="SI ASISTIRÉ"> SI
+                        ASISTIRÉ
+                    </label>
+                    <label class="asistencia__radio">
+                        <input type="radio" name="attendanceOption" value="NO ASISTIRÉ"> NO
+                        ASISTIRÉ
+                    </label>
+                </div>
+            
+                <div class="asistencia__datos">
+                    <label class="asistencia__label" for="userFullName">Nombre y Apellido:</label>
+                    <input class="input__text" type="text" id="userFullName" placeholder="Tu nombre y apellido" required>
+                   
+
+                    <div class="alimenticio">
+                        <h5 class="parrafo alimenticio__title">Si tenés una alimentación especial, te solicitamos
+                            que indiques cual de las siguientes es:</h5>
+                        <div class="alimenticio__container">
+                            <div class="contenedor__alimenticio">
+                                <input class="alimenticio__radios" type="radio" id="celiaca"
+                                    name="alimenticioOption">
+                                <label class="alimenticio__label" for="celiaca">Celíac@</label>
+                            </div>
+                            <div class="contenedor__alimenticio">
+                                <input class="alimenticio__radios" type="radio" id="vegetariana"
+                                    name="alimenticioOption">
+                                <label class="alimenticio__label" for="vegetariana">Vegetarian@</label>
+                            </div>
+                            <div class="contenedor__alimenticio">
+                                <input class="alimenticio__radios" type="radio" id="hipertesion"
+                                    name="alimenticioOption">
+                                <label class="alimenticio__label" for="hipertesion">Hipertesión</label>
+                            </div>
+                            <div class="contenedor__alimenticio">
+                                <input class="alimenticio__radios" type="radio" id="diabetica"
+                                    name="alimenticioOption">
+                                <label class="alimenticio__label" for="diabetica">Diabétic@</label>
+                            </div>
+                            <div class="contenedor__alimenticio">
+                                <input class="alimenticio__radios" type="radio" id="ninguna"
+                                    name="alimenticioOption">
+                                <label class="alimenticio__label" for="ninguna">Ninguna</label>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <label class="asistencia__label asistencia__label2" for="customMessage">Mensaje:</label>
+                    <textarea class="input__text input__text2" id="customMessage"
+                        placeholder="Mensaje opcional por ejemplo una dedicatoria o saludo"></textarea>
+                   
+                    <button class="button__cta boton__cta3" id="botoncito1">
+                        <img class="whatsapp__icon" src="assets/vectores/whatsapp_redondo.svg" alt="">Confirmar Presencia</button>
+                    <button class="button__cta boton__cta3" id="botoncito2"><img class="whatsapp__icon"
+                            src="assets/vectores/whatsapp_redondo.svg" alt="">Confirmar a Mica</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="cierre">
+
+        <img class="cierre__img" src="assets/vectores/arabezco.svg" alt="">
+
+        <p class="cierre__frase">Los pequeños momentos se guardan en el corazón</p>
+
+        <img class="cierre__img cierre__img2" src="assets/vectores/arabezco.svg" alt="">
+
+    </div>
+
+    <div class="nombre">
+        <img class="nombre__img" src="assets/imagenes/mica.webp" alt="">
+    </div>
+
+
+
+
+    <footer class="info">
+        <h6 class="info__text">
+            Página creada por "Luno Digitales" para los 15 de Mica - 2025 &copy todos los derechos reservados
+            - <br>
+            <a class="info__link" href="https://www.luno.net.ar/">
+                www.luno.net.ar
+            </a>
+        </h6>
+    </footer>
+
+
+    <script src="javascript/script.js?v6"></script>
+    <script src="javascript/whatsapp-confirm.js?v55"></script>
+</body>
+
+</html>
